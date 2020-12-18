@@ -215,14 +215,4 @@ pub(crate) fn test_mimc_groth_16<E: PairingEngine>() {
         // let proof = Proof::read(&proof_vec[..]).unwrap();
         // Check the proof
     }
-    // let proving_avg = total_proving / SAMPLES;
-    // let proving_avg =
-    //     proving_avg.subsec_nanos() as f64 / 1_000_000_000f64 + (proving_avg.as_secs() as f64);
-    //
-    // let verifying_avg = total_verifying / SAMPLES;
-    // let verifying_avg =
-    // verifying_avg.subsec_nanos() as f64 / 1_000_000_000f64 + (verifying_avg.as_secs() as f64);
-
-    // println!("Average proving time: {:?} seconds", proving_avg);
-    // println!("Average verifying time: {:?} seconds", verifying_avg);
 }

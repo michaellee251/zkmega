@@ -32,7 +32,7 @@ ark-relations = { version = "0.3", default-features = false, optional = true }
 
 ## Ink!
 #ink_env = { git = "https://github.com/paritytech/ink", default-features = false, optional = true }
-ink_env = { version = "3.0.0-rc3", default-features = false, optional = true }
+ink_env = { version = "6.0.0-alpha", default-features = false, optional = true }
 
 [dev-dependencies]
 ark-relations = { version = "0.3", default-features = false }
